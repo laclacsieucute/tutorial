@@ -110,7 +110,6 @@ Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
 
 <img width="1424" height="165" alt="Ảnh chụp màn hình 2026-11-29 160922" src="https://github.com/user-attachments/assets/5c4777b7-4de9-47dc-8026-5b7e19b0b099" />
 
-
 - Mở Unity Hub, chọn nút Add và chọn "Add project from disk"
 
   <img width="1269" height="199" alt="Ảnh chụp màn hình 2026-11-29 160542" src="https://github.com/user-attachments/assets/86eae828-984f-49e7-9bb5-c1f811513206" />
@@ -126,6 +125,8 @@ Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
 - **Giao diện trong Unity Engine**
 
 <img width="1919" height="1079" alt="Ảnh chụp màn hình 2026-11-29 162832" src="https://github.com/user-attachments/assets/f68b5fa3-b53d-4aa3-b35d-6bcb88e296e9" />
+
+### Tạo game [Prefab](https://www.youtube.com/watch?v=PjAcWUTgMuQ)
 
 - Đầu tiên là tạo một thư mục lớn chứa tất cả các tài nguyên: nhấn chuột phải vào bảng Project nơi chứa các thư mục, chọn Creat -> Folder 
 
@@ -150,6 +151,8 @@ https://github.com/user-attachments/assets/dcedebaf-8f4c-4774-9eaf-a0956c759f47
 
  <img width="1067" height="180" alt="Ảnh chụp màn hình 2026-11-29 164551" src="https://github.com/user-attachments/assets/087e0316-cc82-4d28-aa9e-8cd8edb97bd8" />
 
+**Lúc này ta có thể điểu chỉnh Material theo ý muốn, nội dung đoạn này khá rộng, các đồng chí nên tự tìm hiểu, hoặc đợi tôi tạo một bài viết khác.**
+
 - Kéo thả Model lên bảng Hierachy để tạo Game Project:
 
   <img width="1385" height="825" alt="Ảnh chụp màn hình 2026-11-29 164803" src="https://github.com/user-attachments/assets/e66e88b4-bb8d-4be9-b00b-e7ceedc0de3a" />
@@ -160,7 +163,16 @@ https://github.com/user-attachments/assets/dcedebaf-8f4c-4774-9eaf-a0956c759f47
 
 - Quay trở lại thư mục LacLac, tạo một thư mục mới để chứa các [prefab](https://www.youtube.com/watch?v=PjAcWUTgMuQ), đặt tên thư mục là: prefabs
 
-  <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" />
+  <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" 
+
+- mở thư mục prefabs, kéo thả game object vào đó rồi chọn Original Prefab:
+
+  <img width="552" height="838" alt="Ảnh chụp màn hình 2026-11-29 170115" src="https://github.com/user-attachments/assets/6db20552-3eb8-4a68-8dfb-91b5c2786662" />
+
+<img width="460" height="191" alt="Ảnh chụp màn hình 2026-11-29 170103" src="https://github.com/user-attachments/assets/1f21a33c-fdec-4959-8e2e-bc5515317f48" />
+
+
+
 
 
 
