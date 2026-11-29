@@ -121,6 +121,48 @@ Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
 
 - Lúc này trên Unity Hub sẽ hiện ra tên của Project, nhấn hai lần chuột trái để mở nó ra:
 
-- <img width="1269" height="241" alt="Ảnh chụp màn hình 2026-11-29 161241" src="https://github.com/user-attachments/assets/cca94e16-ef04-4d19-9128-47f80c170179" />
+<img width="1269" height="241" alt="Ảnh chụp màn hình 2026-11-29 161241" src="https://github.com/user-attachments/assets/cca94e16-ef04-4d19-9128-47f80c170179" />
+
+- **Giao diện trong Unity Engine**
+
+<img width="1919" height="1079" alt="Ảnh chụp màn hình 2026-11-29 162832" src="https://github.com/user-attachments/assets/f68b5fa3-b53d-4aa3-b35d-6bcb88e296e9" />
+
+- Đầu tiên là tạo một thư mục lớn chứa tất cả các tài nguyên: nhấn chuột phải vào bảng Project nơi chứa các thư mục, chọn Creat -> Folder 
+
+<img width="1266" height="857" alt="Ảnh chụp màn hình 2026-11-29 163006" src="https://github.com/user-attachments/assets/0f8651c6-8899-4afe-a69c-5d79e6ba585a" 
+
+- Đặt một tên bất kì (tôi sẽ để LacLac)
+
+<img width="487" height="182" alt="Ảnh chụp màn hình 2026-11-29 163308" src="https://github.com/user-attachments/assets/6dc94dc6-6073-405e-b4ba-7cc1663bced4" />
+
+- Mở thư mục đó ra, tạo tiếp một thư mục theo cách tương tự để chứa model, texture, material và đặt một tên bất kì (tôi sẽ để assets)
+
+<img width="302" height="157" alt="Ảnh chụp màn hình 2026-11-29 163757" src="https://github.com/user-attachments/assets/3bf6b99c-f1c1-4f4a-a2dc-9da530cda960" />
+
+- Mở thư mục đó ra và kéo thả file .fbx cùng các texture map đã có vào cửa sổ Project:
+
+https://github.com/user-attachments/assets/dcedebaf-8f4c-4774-9eaf-a0956c759f47
+
+- Chọn model, sau đó chọn Extract Materials để tách Material ra khỏi mode
+
+  <img width="1648" height="1040" alt="Ảnh chụp màn hình 2026-11-29 164304" src="https://github.com/user-attachments/assets/04bc387d-45dd-42d9-ae7f-a6bd8533a8bd" />
+- Kết quả:
+
+ <img width="1067" height="180" alt="Ảnh chụp màn hình 2026-11-29 164551" src="https://github.com/user-attachments/assets/087e0316-cc82-4d28-aa9e-8cd8edb97bd8" />
+
+- Kéo thả Model lên bảng Hierachy để tạo Game Project:
+
+  <img width="1385" height="825" alt="Ảnh chụp màn hình 2026-11-29 164803" src="https://github.com/user-attachments/assets/e66e88b4-bb8d-4be9-b00b-e7ceedc0de3a" />
+
+- Chọn Game Project đó rồi chọn Layer phù hợp, hệ thống ánh sáng của Studio khi sử dụng Plugin Graphic sẽ được quản lý một phần bởi các Layer. _Đoạn này ai không hiểu thì vào discord mà hỏi thêm hoặc là đợi tôi làm một bài hướng dẫn khác về Graphic Plugin của Hanmen_ (-_-) 
+
+  <img width="1916" height="725" alt="Ảnh chụp màn hình 2026-11-29 164958" src="https://github.com/user-attachments/assets/969df04e-fa3c-477a-a2a0-0fe1fa2ec98e" />
+
+- Quay trở lại thư mục LacLac, tạo một thư mục mới để chứa các [prefab](https://www.youtube.com/watch?v=PjAcWUTgMuQ), đặt tên thư mục là: prefabs
+
+  <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" />
 
 
+
+
+ 
