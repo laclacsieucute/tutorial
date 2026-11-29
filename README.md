@@ -45,5 +45,7 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
  
  <img width="761" height="1079" alt="Ảnh chụp màn hình 2026-11-29 144913" src="https://github.com/user-attachments/assets/5752af49-c26b-4c8d-b970-d0c9c24eee12" />
 
-   
+ **Từ giờ các đồng chí sẽ sử dụng mô hình cơ thể này như một cái thước, đo tỉ lệ cho tất cả các vật khác.**
+
+ Với những mô hình được tải về từ trên mạng, việc đưa vào Blender cũng tương tự như làm với mô hình cơ thể vừa rồi.
 
