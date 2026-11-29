@@ -85,6 +85,24 @@ Chọn dấu chư V ở cạnh hình cái Camera rồi chọ Apply:
 ## II. Chuyển đổi dữ liệu trong Unity Engine:
 ### Chuẩn bị công cụ:
 - Tải, cài đặt và xem hướng dẫn về Unity tại [đây](https://unity.com/vn)
-- Tải mã nguồn (source code) dự án của tác giả hooh tại [đây](https://github.com/hooh-hooah/ModdingTool/releases)
-   
+- Tải mã nguồn (source code) dự án Modding Tool của tác giả hooh tại [đây](https://github.com/hooh-hooah/ModdingTool/releases)
+
+   Giải nén file .zip vừa tải, ta có thư mục ModdingTool-0.7.0
+  
+   <img width="698" height="94" alt="Ảnh chụp màn hình 2026-11-29 155927" src="https://github.com/user-attachments/assets/75062a1a-3788-4874-9a7a-1e8df0404415" />
+
+Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
+
+<img width="1424" height="165" alt="Ảnh chụp màn hình 2026-11-29 160922" src="https://github.com/user-attachments/assets/5c4777b7-4de9-47dc-8026-5b7e19b0b099" />
+
+
+- Mở Unity Hub, chọn nút Add và chọn "Add project from disk"
+
+  <img width="1269" height="199" alt="Ảnh chụp màn hình 2026-11-29 160542" src="https://github.com/user-attachments/assets/86eae828-984f-49e7-9bb5-c1f811513206" />
+
+- Khi bảng chọn hiện ra, dán nội dung vừa sao chép vào thanh địa chỉ, nhấn Enter để bảng chọn tìm tới địa chỉ đó, sau đó chọn nút Open
+
+<img width="1268" height="469" alt="Ảnh chụp màn hình 2026-11-29 161045" src="https://github.com/user-attachments/assets/d4c298b9-acba-4efe-8e69-fa0ad5f29e15" />
+
+
 
