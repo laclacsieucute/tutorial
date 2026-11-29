@@ -84,12 +84,12 @@ Chọn dấu chư V ở cạnh hình cái Camera rồi chọ Apply:
 
 ### [Texture](https://colorme.vn/library/texture-map) (nếu có)
 
-1.** Nếu mô hình đang sử dụng các texture map đã được lưu dưới dạng các file ảnh (.png, .jpg,...), đồng chí có thể chuyển luôn sang bước tiếp theo.**
+1. **Nếu mô hình đang sử dụng các texture map đã được lưu dưới dạng các file ảnh (.png, .jpg,...), đồng chí có thể chuyển luôn sang bước tiếp theo.**
 2. **Nếu mô hình đang sử dụng các [Procedure Texture ](https://colorme.vn/library/procedural), thì đồng chí tìm đời nó cái mô hình khác đi cho nhẹ đầu.**
 
    Không, tôi đùa đấy, hãy Bake chúng nó đi, đơn giản lắm, có hướng dẫn ở [đây](https://www.youtube.com/watch?v=EOqqPkdZeEo) này.
 
-## xuất file:
+## Xuất file:
 Chọn đối các đối tượng cần xuất, sau đó mở File -> Export -> FBX 
 
 <img width="831" height="718" alt="Ảnh chụp màn hình 2026-11-29 161956" src="https://github.com/user-attachments/assets/a49009ca-fc20-46b4-8322-4fdfc9b7950f" />
@@ -137,13 +137,14 @@ Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
 
 - Đầu tiên là tạo một thư mục lớn chứa tất cả các tài nguyên: nhấn chuột phải vào bảng Project nơi chứa các thư mục, chọn Creat -> Folder 
 
-<img width="1266" height="857" alt="Ảnh chụp màn hình 2026-11-29 163006" src="https://github.com/user-attachments/assets/0f8651c6-8899-4afe-a69c-5d79e6ba585a" 
+<img width="1266" height="857" alt="Ảnh chụp màn hình 2026-11-29 163006" src="https://github.com/user-attachments/assets/72202afd-69fa-493b-89c5-af508246f47d" />
 
-- Đặt một tên bất kì (tôi sẽ để LacLac)
+
+- Đặt một tên bất kì (tôi sẽ để là LacLac)
 
 <img width="487" height="182" alt="Ảnh chụp màn hình 2026-11-29 163308" src="https://github.com/user-attachments/assets/6dc94dc6-6073-405e-b4ba-7cc1663bced4" />
 
-- Mở thư mục đó ra, tạo tiếp một thư mục theo cách tương tự để chứa model, texture, material và đặt một tên bất kì (tôi sẽ để assets)
+- Mở thư mục đó ra, tạo tiếp một thư mục theo cách tương tự để chứa model, texture, material và đặt một tên bất kì (tôi sẽ để là assets)
 
 <img width="302" height="157" alt="Ảnh chụp màn hình 2026-11-29 163757" src="https://github.com/user-attachments/assets/3bf6b99c-f1c1-4f4a-a2dc-9da530cda960" />
 
@@ -164,13 +165,13 @@ https://github.com/user-attachments/assets/dcedebaf-8f4c-4774-9eaf-a0956c759f47
 
   <img width="1385" height="825" alt="Ảnh chụp màn hình 2026-11-29 164803" src="https://github.com/user-attachments/assets/e66e88b4-bb8d-4be9-b00b-e7ceedc0de3a" />
 
-- Chọn Game Project đó rồi chọn Layer phù hợp, hệ thống ánh sáng của Studio khi sử dụng Plugin Graphic sẽ được quản lý một phần bởi các Layer. _Đoạn này ai không hiểu thì vào discord mà hỏi thêm hoặc là đợi tôi làm một bài hướng dẫn khác về Graphic Plugin của Hanmen_ (-_-) 
+- Chọn Game Project đó rồi chọn Layer phù hợp, hệ thống ánh sáng của Studio khi sử dụng Plugin Graphic sẽ được quản lý một phần bởi các Layer. _Đoạn này ai không hiểu thì vào discord mà hỏi thêm hoặc là đợi tôi làm một bài hướng dẫn khác về Graphic Plugin của Hanmen_    **(-_-)** 
 
   <img width="1916" height="725" alt="Ảnh chụp màn hình 2026-11-29 164958" src="https://github.com/user-attachments/assets/969df04e-fa3c-477a-a2a0-0fe1fa2ec98e" />
 
 - Quay trở lại thư mục LacLac, tạo một thư mục mới để chứa các [prefab](https://www.youtube.com/watch?v=PjAcWUTgMuQ), đặt tên thư mục là: prefabs
 
-  <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" 
+  <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" />
 
 - mở thư mục prefabs, kéo thả game object vào đó rồi chọn Original Prefab. Ta được một prefab sẵn sàng cho việc chuyển đổi thành file .zipmod:
 
@@ -197,7 +198,9 @@ _**Nội dung sẽ được chia làm 3 khối:**_
   <img width="873" height="83" alt="Ảnh chụp màn hình 2026-11-29 171402" src="https://github.com/user-attachments/assets/49a7f9ff-19dc-4600-be9f-24b03b1820c4" />
 
   dòng một để chương trình tìm tới các file Prefab đã được tạo ở bước trước đó
+  
   dòng hai để tìm tới các ảnh thumbnail cho mod
+  
   vì nãy giờ chúng ta lười tạo thumnail, cho nên tôi sẽ xóa dòng thứ hai đi 
 
 - **Khối dưới cùng**
@@ -205,6 +208,7 @@ _**Nội dung sẽ được chia làm 3 khối:**_
 <img width="916" height="110" alt="Ảnh chụp màn hình 2026-11-29 171846" src="https://github.com/user-attachments/assets/18a5b7bf-a7ba-4502-8759-9b587d5de2e7" />
 
 Các thông tin ở đây sẽ được hiển thị trong phần Metadata của KKManager, với mục đích phân biệt các mod, tác giả để hỗ trợ tìm kiếm và hiển thị nội dung mô tả.
+
 Ngoài ra Guid còn là tên file .zipmod sau khi được build.
 
 <img width="1909" height="449" alt="Ảnh chụp màn hình 2026-11-29 172345" src="https://github.com/user-attachments/assets/d630d752-0de5-4df3-8a8b-4097e9cbe65c" />
@@ -226,7 +230,10 @@ studioitem - tên của đồ vật ta đã tạo: phần asset="example" sẽ �
 <img width="854" height="77" alt="Ảnh chụp màn hình 2026-11-29 175746" src="https://github.com/user-attachments/assets/15ddeabd-025c-4bb5-a203-3d2022368cb9" />
 
 
-Dưới đây là cách các phân loại và tên được xuất hiện trong Studio
+- **Dưới đây là nội dung file sau khi sửa và cách các phân loại và tên được xuất hiện trong Studio**
+
+<img width="990" height="358" alt="Ảnh chụp màn hình 2026-11-29 182612" src="https://github.com/user-attachments/assets/ad497846-fb20-4a4a-b2ad-7551b3ea8006" />
+
 
 <img width="1920" height="1080" alt="StudioNEOV2-2026-11-29-17-43-13-UI" src="https://github.com/user-attachments/assets/4f300f34-d20f-4770-be46-b09730303786" />
 
@@ -246,3 +253,6 @@ Nhấn nút Build Mod và đợi cho tới khi xuất hiện thông báo (có â
 Sao chép hoặc cắt dán file .zipmod này vào thư mục chứa các Mod khác của game. Sau đó mở Studio và kiểm tra bản mod của bạn đã được đưa vào hay chưa.
 
 <img width="618" height="633" alt="Ảnh chụp màn hình 2026-11-29 181016" src="https://github.com/user-attachments/assets/a0517d5b-1d02-419b-9a80-4260025d834e" />
+
+
+# chúc may mắn, tôi đi nấu cơm đây, phần credit sẽ bổ sung sau
