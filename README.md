@@ -7,7 +7,7 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - Biết dùng PC
 - Đọc hiểu tiếng Việt, If you don't use Vietnamese, you don't need to read anymore, there is a better guide for you [here](https://hooh-hooah.github.io/#/)
 ### Phần cứng:
-- PC hoặc thiết bị tương tự có thể sử dụng chạy được [Honey Select 2](https://store.steampowered.com/app/1631080/HoneySelect2Libido_DX/)
+- PC hoặc thiết bị tương tự có thể sử dụng chạy được [Honey Select 2](https://store.steampowered.com/app/1631080/HoneySelect2Libido_DX/), _không đáp ứng được cái này thì đồng chí không cần đọc nữa đâu_
 - Bàn phím và chuột. _Đừng dùng touch pad hay tay cầm, đừng tăng độ khó theo cách đó._
 ### Phần mềm:
 - Studio của Honey Select 2 hoặc AI-Shoujo ( nếu bạn thích xài đồ chùa thì tải về từ [BetterRepack](https://dl.betterrepack.com/public/#list-honeyselect2dx) còn nếu bạn là một vị game thủ có đạo đức, hãy mua game trên Steam rồi tải HF patch trên BetterRepack sau)
@@ -20,3 +20,9 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - _Quan trọng nhất là Tâm tịnh, Công không được ngủ. Ăn chay được thì càng tốt_
 - _Vận may_
 <img width="1182" height="821" alt="Ảnh chụp màn hình 2026-11-29 141354" src="https://github.com/user-attachments/assets/917888e7-9c38-47af-a303-3458908f8ce7" />
+
+## I. Xử lý mô hình trong Blender:
+- Không quan trọng các đồng chí lấy mô hình từ đâu (các chợ bán mô hình như [SketchFab](https://sketchfab.com/feed), [CgTrader](https://www.cgtrader.com/), [Meshy](https://www.meshy.ai/vi/discover?utm_source=google&utm_medium=cpc&utm_campaign=24408237559&utm_content=200277030614&utm_term=meshy&gad_source=1&gad_campaignid=24408237559&gbraid=0AAAABBAU5agq8JzXH-hKwT-fDp595clz9&gclid=CjwKCAiAlKrYBhBuEiwA4o3xoy_d9v3GmjHUz9jryK6syMuy6TsGf8mcUTyVzVUdBB_nY50XlAKRehoC1YEQAvD_BwE),... hay tự các đồng chí dựng lại).
+  **Sau khi xong bước này, tối thiểu chúng ta phải có khối 3D (Mesh) hoàn chỉnh và texture-map (nếu có)**
+### Xử lý khối:
+1. Tỷ lệ kích thước:
