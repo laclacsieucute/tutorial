@@ -10,7 +10,7 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - PC hoặc thiết bị tương tự có thể sử dụng chạy được [Honey Select 2](https://store.steampowered.com/app/1631080/HoneySelect2Libido_DX/), _không đáp ứng được cái này thì đồng chí không cần đọc nữa đâu_
 - Bàn phím và chuột. _Đừng dùng touch pad hay tay cầm, đừng tăng độ khó theo cách đó._
 ### Phần mềm:
-- Studio của Honey Select 2 hoặc AI-Shoujo ( nếu bạn thích xài đồ chùa thì tải về từ [BetterRepack](https://dl.betterrepack.com/public/#list-honeyselect2dx) còn nếu bạn là một vị game thủ có đạo đức, hãy mua game trên Steam rồi tải HF patch trên BetterRepack sau)
+- Studio của Honey Select 2 hoặc AI-Shoujo ( nếu bạn thích xài đồ chùa thì tải về từ [BetterRepack](https://dl.betterrepack.com/public/#list-honeyselect2dx) còn nếu bạn là một vị game thủ có đạo đức, hãy mua game trên Steam rồi tải HF patch trên BetterRepack sau) Bắt buộc phải dùng Mod-pack hoặc Patch của BetterRepack
 - Phần mềm dựng mô hình 3D ([Blender](https://www.blender.org/), [Maya](https://www.autodesk.com/asean/products/maya/overview?term=1-YEAR&tab=subscription&mktvar002=afc_asean_nmpi_ppc&AID=13425272&PID=8206971&gclsrc=aw.ds&&cjevent=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&click_id=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&gclsrc=aw.ds&gad_source=1&gad_campaignid=21039297752&gbraid=0AAAAADmwRu46kji2HrpWASyrnwYDK5mtD),...). Hướng dẫn sẽ dùng phần mềm Blender, lý thuyết có thể áp dụng với bất kì công cụ nào khác hoạt động tương tự.
 - Nên sử dụng kèm phần mềm xử lý hình ảnh 2D ([photoshop](https://www.adobe.com/vn_vi/products/photoshop/landpa.html?sdid=GVTYXXRQ&mv=search&mv2=paidsearch&ef_id=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE:G:s&s_kwcid=AL!3085!3!708103332652!e!!g!!photoshop!21537535815!165604689077&gad_source=1&gad_campaignid=21537535815&gbraid=0AAAAADoVWmRRRu4NZ5Yb4qjX8x2AQa8hL&gclid=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE), [Gimp](https://www.gimp.org/), [Krita](https://krita.org/en/),...)
 
@@ -26,7 +26,16 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
   **Sau khi xong bước này, tối thiểu chúng ta phải có khối 3D (Mesh) hoàn chỉnh và texture-map (nếu có)**
 ### Xử lý khối:
 1. Tỷ lệ kích thước:
-- áp dụng đúng tỉ lệ kích thước của mô hình ngay từ đầu sẽ tiết kiệm thời gian cho các bước sau và tránh gặp lỗi khi áp dụng các giả lập vật lý khác.
-   <img width="786" height="878" alt="Ảnh chụp màn hình 2026-11-29 143513" src="https://github.com/user-attachments/assets/b9007dd7-1386-4603-90e5-1670d497d1e3" />
+- Áp dụng đúng tỉ lệ kích thước của mô hình ngay từ đầu sẽ tiết kiệm thời gian cho các bước sau và tránh gặp lỗi khi áp dụng các giả lập vật lý khác.
+- Sử dụng mô hình cơ thể người có sẵn trong game để làm chuẩn:
+- Bước 1: Mở phần tạo nhân vật trong game, Mở bảng chọn "Material Editor"
+- Bước 2: Tìm và lấy mô hình cơ thể nhân vật, ta sẽ được một file có đuôi ".obj" trong thư mục UserData\MaterialEditor:
+- Bước 3: Kéo thả mô hình cơ thể đó vào Blender, sẽ hiện ra bảng tùy chọn, hãy đảm bảo mục "Scale" là 1:
+<img width="626" height="430" alt="Ảnh chụp màn hình 2026-11-29 144645" src="https://github.com/user-attachments/assets/b2d365e9-8242-4778-9769-d3a5f84fd551" />
+
+ Nếu được các cụ phù hộ thì bạn sẽ thấy một thứ như thế này:
+ 
+ <img width="761" height="1079" alt="Ảnh chụp màn hình 2026-11-29 144913" src="https://github.com/user-attachments/assets/5752af49-c26b-4c8d-b970-d0c9c24eee12" />
+
    
 
