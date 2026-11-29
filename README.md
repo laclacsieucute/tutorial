@@ -165,15 +165,60 @@ https://github.com/user-attachments/assets/dcedebaf-8f4c-4774-9eaf-a0956c759f47
 
   <img width="1103" height="241" alt="Ảnh chụp màn hình 2026-11-29 165632" src="https://github.com/user-attachments/assets/edd2972b-0339-4b8d-a7d7-41bba38d997e" 
 
-- mở thư mục prefabs, kéo thả game object vào đó rồi chọn Original Prefab:
+- mở thư mục prefabs, kéo thả game object vào đó rồi chọn Original Prefab. Ta được một prefab sẵn sàng cho việc chuyển đổi thành file .zipmod:
 
   <img width="552" height="838" alt="Ảnh chụp màn hình 2026-11-29 170115" src="https://github.com/user-attachments/assets/6db20552-3eb8-4a68-8dfb-91b5c2786662" />
 
 <img width="460" height="191" alt="Ảnh chụp màn hình 2026-11-29 170103" src="https://github.com/user-attachments/assets/1f21a33c-fdec-4959-8e2e-bc5515317f48" />
 
+### Tạo File .zipmod 
+- Quay trở lại thư mục Laclac, nhấn chuột trái và chọn Mod XML Template -> Studio Map and Item
 
+<img width="1121" height="912" alt="Ảnh chụp màn hình 2026-11-29 170642" src="https://github.com/user-attachments/assets/8ff07d39-c876-4be0-a966-9eb006f5daef" />
 
+- Ta sẽ có một file .sxml có tên mod
 
+<img width="392" height="166" alt="Ảnh chụp màn hình 2026-11-29 170950" src="https://github.com/user-attachments/assets/1fa634bf-ef97-4ea5-8c87-414417d645b9" />
+
+- Mở file đó trong Visual Studio bằng cách chọn và nhấn Enter hoặc nhấn hai lần chuột trái, chúng ta sẽ có giao diện như thế này:
+
+  <img width="1919" height="1079" alt="Ảnh chụp màn hình 2026-11-29 171217" src="https://github.com/user-attachments/assets/e1bcce5a-daa2-4ffa-87d1-756ae8111a21" />
+
+_**Nội dung sẽ được chia làm 3 khối:**_
+- **Khối trên cùng:**
+
+  <img width="873" height="83" alt="Ảnh chụp màn hình 2026-11-29 171402" src="https://github.com/user-attachments/assets/49a7f9ff-19dc-4600-be9f-24b03b1820c4" />
+
+  dòng một để chương trình tìm tới các file Prefab đã được tạo ở bước trước đó
+  dòng hai để tìm tới các ảnh thumbnail cho mod
+  vì nãy giờ chúng ta lười tạo thumnail, cho nên tôi sẽ xóa dòng thứ hai đi 
+
+- **Khối dưới cùng**
+
+<img width="916" height="110" alt="Ảnh chụp màn hình 2026-11-29 171846" src="https://github.com/user-attachments/assets/18a5b7bf-a7ba-4502-8759-9b587d5de2e7" />
+
+Các thông tin ở đây sẽ được hiển thị trong phần Metadata của KKManager, với mục đích phân biệt các mod, tác giả để hỗ trợ tìm kiếm và hiển thị nội dung mô tả.
+Ngoài ra Guid còn là tên file .zipmod sau khi được build.
+
+<img width="1909" height="449" alt="Ảnh chụp màn hình 2026-11-29 172345" src="https://github.com/user-attachments/assets/d630d752-0de5-4df3-8a8b-4097e9cbe65c" />
+
+- **Khối ở giữa**
+  
+<img width="828" height="196" alt="Ảnh chụp màn hình 2026-11-29 172709" src="https://github.com/user-attachments/assets/0b4c988e-c204-463a-880d-3d6802188ed0" />
+
+phần bigcategory - phân loại lớn: thường sẽ dùng để phân biệt mod của bạn với các tác giả khác. Ta sẽ thay id và name của mình vào đó:
+
+<img width="390" height="41" alt="Ảnh chụp màn hình 2026-11-29 173328" src="https://github.com/user-attachments/assets/de19d56d-1430-49ee-9839-a30e47501ec1" />
+
+midcategory - phân loại nhỏ hơn: thường dùng để phân biệt các loại mô hình của cùng một tác giả thành các nhóm khác nhau. Ta viết lại id của phần big-category rồi điền id và name riêng của mình vào đó:
+
+<img width="570" height="40" alt="Ảnh chụp màn hình 2026-11-29 173634" src="https://github.com/user-attachments/assets/b7139bd3-39fb-4972-9190-e1ce2e68096a" />
+
+studioitem - tên của đồ vật ta đã tạo: phần example sẽ được thay bằng tên của prefab trong Unity, phần Example Item sẽ được thay bằng tên của đồ vật mà chúng ta muốn xuất hiện trong Studio.
+
+<img width="275" height="181" alt="Ảnh chụp màn hình 2026-11-29 174225" src="https://github.com/user-attachments/assets/b8835b5b-20f1-4ec2-86ea-28315052969a" />
+
+<img width="862" height="49" alt="Ảnh chụp màn hình 2026-11-29 174136" src="https://github.com/user-attachments/assets/cb7ce854-7636-4c96-a8e3-16f0469da5a2" />
 
 
 
