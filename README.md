@@ -52,8 +52,36 @@ https://github.com/user-attachments/assets/a4802fac-074e-4626-b058-8a3d9e583843
  
  <img width="761" height="1079" alt="Ảnh chụp màn hình 2026-11-29 144913" src="https://github.com/user-attachments/assets/5752af49-c26b-4c8d-b970-d0c9c24eee12" />
 
- **Từ giờ các đồng chí sẽ sử dụng mô hình cơ thể này như một cái thước, đo tỉ lệ cho tất cả các vật khác.**
+ **Từ giờ các đồng chí sẽ sử dụng mô hình cơ thể này như một cái thước, các vật thể khác sẽ điều chỉnh kích thước và vị trí theo mô hình cơ thể này.**
 
  Với những mô hình được tải về từ trên mạng, việc đưa vào Blender cũng tương tự như làm với mô hình cơ thể vừa rồi.
  
+ Để điều chỉnh vị trí và kích thước mô hình, hãy chọn chúng bằng chuột phải hoặc kéo thả, sau đó bấm G để di chuyển, bấm S để thay đổi kích thước.
+ 
+ Sau khi có kết quả mong muốn, nhấn Ctrl + A và chọn "All Transforms" để đưa "Scale" về 1
+ 
+ [xem thêm hướng dẫn sử dụng Blender](https://www.google.com/search?q=h%C6%B0%E1%BB%9Bng+d%E1%BA%ABn+blender&oq=h%C6%B0%E1%BB%9Bng+d%E1%BA%ABn+blender&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIICAIQABgWGB4yCAgDEAAYFhgeMggIBBAAGBYYHjIICAUQABgWGB4yCAgGEAAYFhgeMggIBxAAGBYYHjIICAgQABgWGB4yCAgJEAAYFhge0gEIMzQ4MGowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8)
+
+https://github.com/user-attachments/assets/df89d268-0a3c-4a8e-8adf-3bd7c29cf4a4
+
+2. Đảm bảo tất cả các Modifier đã được áp dụng:
+   Chọn hình cây cờ - lê màu xanh ở bên phải, sẽ mở bảng Modifier.
+   
+<img width="1902" height="565" alt="Ảnh chụp màn hình 2026-11-29 151928" src="https://github.com/user-attachments/assets/89cc9236-7cd5-49f4-ac1f-23e874a0c599" />
+
+Chọn dấu chư V ở cạnh hình cái Camera rồi chọ Apply:
+
+<img width="329" height="228" alt="Ảnh chụp màn hình 2026-11-29 152153" src="https://github.com/user-attachments/assets/8aa5d174-78c9-43c3-b986-cefed490663b" />
+
+**Về cơ bản thì khối của vật thể đã có thể đưa sang bước tiếp theo**
+
+### [Texture](https://colorme.vn/library/texture-map) (nếu có)
+
+1.** Nếu mô hình đang sử dụng các texture map đã được lưu dưới dạng các file ảnh (.png, .jpg,...), đồng chí có thể chuyển luôn sang bước tiếp theo.**
+2. **Nếu mô hình đang sử dụng các [Procedure Texture ](https://colorme.vn/library/procedural), thì đồng chí tìm đời nó cái mô hình khác đi cho nhẹ đầu.**
+
+   Không, tôi đùa đấy, hãy Bake chúng nó đi, đơn giản lắm, có hướng dẫn ở [đây](https://www.youtube.com/watch?v=EOqqPkdZeEo) này.
+
+
+   
 
