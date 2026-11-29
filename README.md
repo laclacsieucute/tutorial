@@ -39,6 +39,13 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 
 
 - Bước 3: Kéo thả mô hình cơ thể đó vào Blender, sẽ hiện ra bảng tùy chọn, hãy đảm bảo mục "Scale" là 1:
+
+
+
+https://github.com/user-attachments/assets/a4802fac-074e-4626-b058-8a3d9e583843
+
+
+
 <img width="626" height="430" alt="Ảnh chụp màn hình 2026-11-29 144645" src="https://github.com/user-attachments/assets/b2d365e9-8242-4778-9769-d3a5f84fd551" />
 
  Nếu được các cụ phù hộ thì bạn sẽ thấy một thứ như thế này:
@@ -48,4 +55,5 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
  **Từ giờ các đồng chí sẽ sử dụng mô hình cơ thể này như một cái thước, đo tỉ lệ cho tất cả các vật khác.**
 
  Với những mô hình được tải về từ trên mạng, việc đưa vào Blender cũng tương tự như làm với mô hình cơ thể vừa rồi.
+ 
 
