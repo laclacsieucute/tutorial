@@ -82,6 +82,9 @@ Chọn dấu chư V ở cạnh hình cái Camera rồi chọ Apply:
 
    Không, tôi đùa đấy, hãy Bake chúng nó đi, đơn giản lắm, có hướng dẫn ở [đây](https://www.youtube.com/watch?v=EOqqPkdZeEo) này.
 
-
+## II. Chuyển đổi dữ liệu trong Unity Engine:
+### Chuẩn bị công cụ:
+- Tải, cài đặt và xem hướng dẫn về Unity tại [đây](https://unity.com/vn)
+- Tải mã nguồn (source code) dự án của tác giả hooh tại [đây](https://github.com/hooh-hooah/ModdingTool/releases)
    
 
