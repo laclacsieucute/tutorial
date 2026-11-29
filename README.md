@@ -1,6 +1,12 @@
 # Hướng dẫn dành cho tân thủ - Tạo file .zipmod cho mô hình 3D
 _độ dễ: cực dễ_
 
+**Tóm tắt nội dung**
+- Hướng dẫn cơ bản về xuất file 3D
+- Tạo prefab bằng Unity Engine
+- Chuyển đổi Prefab thành file .zipmod bằng Modding Tool của Hooh
+   _- Nếu bạn đã có thể thực hiện được tất cả những nội dung trên thì không cần đọc tiếp nữa._
+
 _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 ## Yêu cầu:
 ### Kĩ năng tối thiểu:
@@ -15,7 +21,7 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - Nên sử dụng kèm phần mềm xử lý hình ảnh 2D ([photoshop](https://www.adobe.com/vn_vi/products/photoshop/landpa.html?sdid=GVTYXXRQ&mv=search&mv2=paidsearch&ef_id=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE:G:s&s_kwcid=AL!3085!3!708103332652!e!!g!!photoshop!21537535815!165604689077&gad_source=1&gad_campaignid=21537535815&gbraid=0AAAAADoVWmRRRu4NZ5Yb4qjX8x2AQa8hL&gclid=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE), [Gimp](https://www.gimp.org/), [Krita](https://krita.org/en/),...)
 
 ### _Những thứ bổ sung, không có cũng được:_
--_ Ghế ngồi tốt, vị trí ngồi đủ ánh sáng, thoáng khí_
+- _ Ghế ngồi tốt, vị trí ngồi đủ ánh sáng, thoáng khí_
 - _Cà phê, hương trầm kết hợp nhạc thiền_
 - _Quan trọng nhất là Tâm tịnh, Công không được ngủ. Ăn chay được thì càng tốt_
 - _Vận may_
