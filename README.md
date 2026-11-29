@@ -29,7 +29,15 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - Áp dụng đúng tỉ lệ kích thước của mô hình ngay từ đầu sẽ tiết kiệm thời gian cho các bước sau và tránh gặp lỗi khi áp dụng các giả lập vật lý khác.
 - Sử dụng mô hình cơ thể người có sẵn trong game để làm chuẩn:
 - Bước 1: Mở phần tạo nhân vật trong game, Mở bảng chọn "Material Editor"
+
+<img width="1920" height="601" alt="HoneySelect2-2026-11-29-14-52-53-UI" src="https://github.com/user-attachments/assets/a57a7741-c518-4d21-9145-79a851955e48" />
+
+  
 - Bước 2: Tìm và lấy mô hình cơ thể nhân vật, ta sẽ được một file có đuôi ".obj" trong thư mục UserData\MaterialEditor:
+
+<img width="1920" height="547" alt="HoneySelect2-2026-11-29-14-54-30-UI" src="https://github.com/user-attachments/assets/07f9d192-6c80-42e6-9a74-4330b03592ba" />
+
+
 - Bước 3: Kéo thả mô hình cơ thể đó vào Blender, sẽ hiện ra bảng tùy chọn, hãy đảm bảo mục "Scale" là 1:
 <img width="626" height="430" alt="Ảnh chụp màn hình 2026-11-29 144645" src="https://github.com/user-attachments/assets/b2d365e9-8242-4778-9769-d3a5f84fd551" />
 
