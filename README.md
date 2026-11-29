@@ -26,3 +26,7 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
   **Sau khi xong bước này, tối thiểu chúng ta phải có khối 3D (Mesh) hoàn chỉnh và texture-map (nếu có)**
 ### Xử lý khối:
 1. Tỷ lệ kích thước:
+- áp dụng đúng tỉ lệ kích thước của mô hình ngay từ đầu sẽ tiết kiệm thời gian cho các bước sau và tránh gặp lỗi khi áp dụng các giả lập vật lý khác.
+   <img width="786" height="878" alt="Ảnh chụp màn hình 2026-11-29 143513" src="https://github.com/user-attachments/assets/b9007dd7-1386-4603-90e5-1670d497d1e3" />
+   
+
