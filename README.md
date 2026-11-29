@@ -82,6 +82,21 @@ Chọn dấu chư V ở cạnh hình cái Camera rồi chọ Apply:
 
    Không, tôi đùa đấy, hãy Bake chúng nó đi, đơn giản lắm, có hướng dẫn ở [đây](https://www.youtube.com/watch?v=EOqqPkdZeEo) này.
 
+## xuất file:
+Chọn đối các đối tượng cần xuất, sau đó mở File -> Export -> FBX 
+
+<img width="831" height="718" alt="Ảnh chụp màn hình 2026-11-29 161956" src="https://github.com/user-attachments/assets/a49009ca-fc20-46b4-8322-4fdfc9b7950f" />
+
+Đặt tên và điểu chỉnh các tùy chọn phù hợp:
+
+<img width="827" height="909" alt="Ảnh chụp màn hình 2026-11-29 162300" src="https://github.com/user-attachments/assets/844a6b75-bbe5-4245-b5c9-4bdd6a0cad81" />
+
+Kết quả:
+File .fbx chứa mô hình và các texture map.
+
+<img width="925" height="229" alt="Ảnh chụp màn hình 2026-11-29 162626" src="https://github.com/user-attachments/assets/6b9b1bd6-be9d-4648-8dbd-463c898b8b5e" />
+
+
 ## II. Chuyển đổi dữ liệu trong Unity Engine:
 ### Chuẩn bị công cụ:
 - Tải, cài đặt và xem hướng dẫn về Unity tại [đây](https://unity.com/vn)
@@ -104,5 +119,8 @@ Mở thư mục đó ra và sao chép nội dung trên thanh địa chỉ.
 
 <img width="1268" height="469" alt="Ảnh chụp màn hình 2026-11-29 161045" src="https://github.com/user-attachments/assets/d4c298b9-acba-4efe-8e69-fa0ad5f29e15" />
 
+- Lúc này trên Unity Hub sẽ hiện ra tên của Project, nhấn hai lần chuột trái để mở nó ra:
+
+- <img width="1269" height="241" alt="Ảnh chụp màn hình 2026-11-29 161241" src="https://github.com/user-attachments/assets/cca94e16-ef04-4d19-9128-47f80c170179" />
 
 
