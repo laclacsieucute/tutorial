@@ -11,3 +11,12 @@ _trao đổi thêm tại Discord:_ https://discord.gg/gxVcaj8QCD
 - Bàn phím và chuột. _Đừng dùng touch pad hay tay cầm, đừng tăng độ khó theo cách đó._
 ### Phần mềm:
 - Studio của Honey Select 2 hoặc AI-Shoujo ( nếu bạn thích xài đồ chùa thì tải về từ [BetterRepack](https://dl.betterrepack.com/public/#list-honeyselect2dx) còn nếu bạn là một vị game thủ có đạo đức, hãy mua game trên Steam rồi tải HF patch trên BetterRepack sau)
+- Phần mềm dựng mô hình 3D ([Blender](https://www.blender.org/), [Maya](https://www.autodesk.com/asean/products/maya/overview?term=1-YEAR&tab=subscription&mktvar002=afc_asean_nmpi_ppc&AID=13425272&PID=8206971&gclsrc=aw.ds&&cjevent=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&click_id=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo4RU1_dRcgNf99IOCrj1ZzBnqkcnKq_AtgBJioUZTpSBbUzckJH6kxoCarAQAvD_BwE&gclsrc=aw.ds&gad_source=1&gad_campaignid=21039297752&gbraid=0AAAAADmwRu46kji2HrpWASyrnwYDK5mtD),...). Hướng dẫn sẽ dùng phần mềm Blender, lý thuyết có thể áp dụng với bất kì công cụ nào khác hoạt động tương tự.
+- Nên sử dụng kèm phần mềm xử lý hình ảnh 2D ([photoshop](https://www.adobe.com/vn_vi/products/photoshop/landpa.html?sdid=GVTYXXRQ&mv=search&mv2=paidsearch&ef_id=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE:G:s&s_kwcid=AL!3085!3!708103332652!e!!g!!photoshop!21537535815!165604689077&gad_source=1&gad_campaignid=21537535815&gbraid=0AAAAADoVWmRRRu4NZ5Yb4qjX8x2AQa8hL&gclid=CjwKCAiAlKrYBhBuEiwA4o3xowGojXtnMrDBKmL0hpw7fhz9vRrUdWJk-ZrcPL_aJoMa5srKT5ZGnRoCqsYQAvD_BwE), [Gimp](https://www.gimp.org/), [Krita](https://krita.org/en/),...)
+
+### _Những thứ bổ sung, không có cũng được:_
+-_ Ghế ngồi tốt, vị trí ngồi đủ ánh sáng, thoáng khí_
+- _Cà phê, hương trầm kết hợp nhạc thiền_
+- _Quan trọng nhất là Tâm tịnh, Công không được ngủ. Ăn chay được thì càng tốt_
+- _Vận may_
+<img width="1182" height="821" alt="Ảnh chụp màn hình 2026-11-29 141354" src="https://github.com/user-attachments/assets/917888e7-9c38-47af-a303-3458908f8ce7" />
