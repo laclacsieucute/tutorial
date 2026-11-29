@@ -4,7 +4,7 @@ _độ dễ: cực dễ_
 **Tóm tắt nội dung**
 - Hướng dẫn cơ bản về xuất file 3D
 - Tạo prefab bằng Unity Engine
-- Chuyển đổi Prefab thành file .zipmod bằng Modding Tool của Hooh
+- Chuyển đổi Prefab thành file .zipmod cho Studio item bằng Modding Tool của Hooh
   
  _Nếu bạn đã có thể thực hiện được tất cả những nội dung trên thì không cần đọc tiếp nữa._
 
