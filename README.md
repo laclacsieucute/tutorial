@@ -214,12 +214,28 @@ midcategory - phân loại nhỏ hơn: thường dùng để phân biệt các l
 
 <img width="570" height="40" alt="Ảnh chụp màn hình 2026-11-29 173634" src="https://github.com/user-attachments/assets/b7139bd3-39fb-4972-9190-e1ce2e68096a" />
 
-studioitem - tên của đồ vật ta đã tạo: phần example sẽ được thay bằng tên của prefab trong Unity, phần Example Item sẽ được thay bằng tên của đồ vật mà chúng ta muốn xuất hiện trong Studio.
+studioitem - tên của đồ vật ta đã tạo: phần asset="example" sẽ được thay bằng  object="tên của prefab" trong Unity, phần Example Item sẽ được thay bằng tên của đồ vật mà chúng ta muốn xuất hiện trong Studio.
 
-<img width="275" height="181" alt="Ảnh chụp màn hình 2026-11-29 174225" src="https://github.com/user-attachments/assets/b8835b5b-20f1-4ec2-86ea-28315052969a" />
-
-<img width="862" height="49" alt="Ảnh chụp màn hình 2026-11-29 174136" src="https://github.com/user-attachments/assets/cb7ce854-7636-4c96-a8e3-16f0469da5a2" />
+<img width="854" height="77" alt="Ảnh chụp màn hình 2026-11-29 175746" src="https://github.com/user-attachments/assets/15ddeabd-025c-4bb5-a203-3d2022368cb9" />
 
 
+Dưới đây là cách các phân loại và tên được xuất hiện trong Studio
 
- 
+<img width="1920" height="1080" alt="StudioNEOV2-2026-11-29-17-43-13-UI" src="https://github.com/user-attachments/assets/4f300f34-d20f-4770-be46-b09730303786" />
+
+Nhấn Ctrl + S để lưu lại toàn bộ nội dung.
+
+Trở về Unity, chọn nút Test Mod 
+
+<img width="1509" height="1055" alt="Ảnh chụp màn hình 2026-11-29 180122" src="https://github.com/user-attachments/assets/7745f844-4154-4495-8b60-14a16683990a" />
+
+**Nếu như nút Build Mod có màu xanh lá thì tức là bản mod của bạn đã sẵn sàng để được build.**
+
+
+Nhấn nút Build Mod và đợi cho tới khi xuất hiện thông báo (có âm thanh đi kèm). Ta sẽ có một file .zipmod tại nơi chứa mã nguồn dự án
+
+<img width="742" height="576" alt="Ảnh chụp màn hình 2026-11-29 180518" src="https://github.com/user-attachments/assets/bc555e1c-96f0-4666-ad5a-529526a3d242" />
+
+Sao chép hoặc cắt dán file .zipmod này vào thư mục chứa các Mod khác của game. Sau đó mở Studio và kiểm tra bản mod của bạn đã được đưa vào hay chưa.
+
+<img width="618" height="633" alt="Ảnh chụp màn hình 2026-11-29 181016" src="https://github.com/user-attachments/assets/a0517d5b-1d02-419b-9a80-4260025d834e" />
