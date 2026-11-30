@@ -255,5 +255,19 @@ Sao chép hoặc cắt dán file .zipmod này vào thư mục chứa các Mod kh
 
 <img width="618" height="633" alt="Ảnh chụp màn hình 2026-11-29 181016" src="https://github.com/user-attachments/assets/a0517d5b-1d02-419b-9a80-4260025d834e" />
 
+ _______________________________________________________
+Nếu bạn đọc tới dòng này mà vẫn chưa tạo được mod thì do bạn đen rồi. Kiểm tra lại từ đầu xem có sai bước nào không. Nếu không thì qua discord để hỏi, vì có thể tôi quá gà nên đã bỏ sót chi tiết nào đó và câu hỏi của bạn sẽ giúp tôi biết đó là chi tiết nào.
 
-# chúc may mắn, tôi đi nấu cơm đây, phần credit sẽ bổ sung sau
+Nói chung thì tài liệu này cũng chỉ hướng dẫn duy nhất việc đưa mô hình 3D vào trong Studio thôi. Có rất nhiều nội dung kiến thức xoay quanh không thể đề cập hết ở đây. Nhưng ít nhất tôi có để lại một vài từ khóa hoặc link tới các bài viết có nội dung liên quan. Bạn nên tự tìm hiểu. 
+
+Chúc bạn may mắn.
+
+# **Credit:**
+**Tôi xin trắng trợ trơ tráo nhưng đầy trân trọng cảm ơn tới các đối tượng bị tôi đề cập ở đây (dù họ có muốn hay không)**
+- Hồng Sơn vì ủng hộ cốc mì Hảo Hảo
+- [Hooh](https://x.com/hooh_hooah) và cộng đồng Modder vì môi trường và công cụ họ tạo ra.
+- Một hãng game đã đổi tên nào đó mà ai cũng biết
+- Các trang web, cá nhân đã chia sẻ tài liệu, kiến thức được tôi sử dụng để bổ sung cho bài viết: Colorme.vn, Game Học, Việt Nguyễn, Sai Game
+- Các nhãn hàng chưa bao giờ và sẽ không bao giờ tài trợ
+- Cảm ơn mẹ thiên nhiên, cảm ơn nhân loại, cảm ơn Đảng và Nhà nước, cảm ơn các cháu thiếu nhi, cảm ơn tầng lớp lao động, cảm ơn các cô lao công và ông bảo vệ.
+
