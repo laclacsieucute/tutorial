@@ -1,4 +1,4 @@
-# Hướng dẫn dành cho tân thủ - Tạo file .zipmod cho mô hình 3D
+# Hướng dẫn dành cho tân thủ - Tạo file .zipmod cho mô hình 3D dùng trong Studio HS2
 _độ dễ: cực dễ_
 
 **Tóm tắt nội dung**
